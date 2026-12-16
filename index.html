@@ -608,59 +608,31 @@
       background: var(--surface);
     }
 
-    /* Split Showcase Card (Left Profile + Right Playable Video) */
+    /* Split Showcase Card (Left Profile + Right Playable Video, Always Side-by-Side) */
     .split-showcase {
-      margin: 26px 0 32px;
+      margin: 26px auto 32px;
+      max-width: 700px;
       border-radius: var(--radius-lg);
-      background: linear-gradient(160deg, #10141F 0%, #171D2B 100%);
+      background: #10141F;
       color: #F8FAFC;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 22px 54px rgba(15, 23, 42, 0.22);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 22px 54px rgba(15, 23, 42, 0.20);
       overflow: hidden;
-    }
-
-    .split-stage {
-      padding: 20px 22px 18px;
-      background: #090C12;
     }
 
     .split-grid {
       display: grid;
       grid-template-columns: 502fr 563fr;
-      gap: 14px;
-      max-width: 660px;
-      margin: 0 auto;
+      gap: 0;
+      width: 100%;
       align-items: stretch;
-    }
-
-    .split-col {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .split-col-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 12px;
-      font-weight: 700;
-      color: #CBD5E1;
-      padding: 0 4px;
-    }
-
-    .split-col-head .tag-hot {
-      color: #FDBA74;
+      background: #000000;
     }
 
     .split-pane {
       position: relative;
-      border-radius: 16px;
       overflow: hidden;
       background: #000000;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.48);
-      flex: 1;
       display: flex;
       flex-direction: column;
     }
@@ -668,6 +640,7 @@
     .split-pane-img {
       cursor: zoom-in;
       background: #FFFFFF;
+      border-right: 2px solid #0B0D12;
     }
 
     .split-pane-img img {
@@ -688,12 +661,12 @@
     }
 
     .split-showcase figcaption {
-      padding: 13px 20px;
+      padding: 13px 18px;
       font-size: 13.5px;
       line-height: 1.6;
       color: #CBD5E1;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(255, 255, 255, 0.03);
+      background: #121723;
     }
 
     /* Video Cinema Cards */
@@ -1270,13 +1243,13 @@
         display: none;
       }
 
-      .split-stage {
-        padding: 14px 12px;
+      .split-showcase .video-card-head {
+        padding: 11px 14px;
       }
 
-      .split-grid {
-        grid-template-columns: 1fr;
-        max-width: 340px;
+      .split-showcase figcaption {
+        padding: 11px 14px;
+        font-size: 12.5px;
       }
     }
   </style>
@@ -1360,40 +1333,26 @@
       <figure class="split-showcase" id="fig-02-split">
         <div class="video-card-head">
           <div class="video-title-group">
-            <span class="video-pill video-pill-v2">🔥 实锤对比 · 左主页 + 右原视频</span>
-            <span class="video-title">@flipmas.usa 主页与 646 万播放爆款原片</span>
+            <span class="video-pill video-pill-v2">左主页 · 右原视频</span>
+            <span class="video-title">@flipmas.usa 646 万播放实锤</span>
           </div>
           <div class="video-meta-right">
             <span>24.6 万赞 · 3,377 评论</span>
             <a class="video-download" href="https://www.instagram.com/reel/DgYAE27O0D8/" target="_blank" rel="noopener noreferrer">原 IG 链接 ↗</a>
           </div>
         </div>
-        <div class="split-stage">
-          <div class="split-grid">
-            <div class="split-col">
-              <div class="split-col-head">
-                <span>📱 左侧 · @flipmas.usa 主页</span>
-                <span style="font-weight:500;opacity:0.75;">点击放大</span>
-              </div>
-              <div class="split-pane split-pane-img lightbox-trigger" data-src="assets/images/02_flipmas_profile_left.png" data-caption="图 2（左）｜@flipmas.usa IG 主页：1.6 万粉硬发 475 贴，置顶 646 万 / 139 万 / 62.9 万播放">
-                <img src="assets/images/02_flipmas_profile_left.png" alt="@flipmas.usa 主页截图" loading="lazy" />
-              </div>
-            </div>
-            <div class="split-col">
-              <div class="split-col-head">
-                <span class="tag-hot">▶ 右侧 · 646 万播放原视频</span>
-                <span style="font-weight:500;opacity:0.75;">14s · 可直接播放</span>
-              </div>
-              <div class="split-pane split-pane-video">
-                <video controls playsinline preload="metadata" poster="assets/videos/poster_00.jpg">
-                  <source src="assets/videos/vid_00_flipmas_original.mp4" type="video/mp4" />
-                  您的浏览器暂不支持内嵌视频播放。
-                </video>
-              </div>
-            </div>
+        <div class="split-grid">
+          <div class="split-pane split-pane-img lightbox-trigger" data-src="assets/images/02_flipmas_profile_left.png" data-caption="图 2（左）｜@flipmas.usa IG 主页：1.6 万粉硬发 475 贴，置顶 646 万 / 139 万 / 62.9 万播放">
+            <img src="assets/images/02_flipmas_profile_left.png" alt="@flipmas.usa 主页截图" loading="lazy" />
+          </div>
+          <div class="split-pane split-pane-video">
+            <video controls playsinline preload="metadata" poster="assets/videos/poster_00.jpg">
+              <source src="assets/videos/vid_00_flipmas_original.mp4" type="video/mp4" />
+              您的浏览器暂不支持内嵌视频播放。
+            </video>
           </div>
         </div>
-        <figcaption>图 2｜@flipmas.usa 主页（左）与 646 万播放原视频（右）实锤：1.6 万粉硬发 475 贴，单条 24.6 万赞 / 3,377 评论（右侧可直接点播原视频，左侧点击可放大主页原图）</figcaption>
+        <figcaption>图 2｜@flipmas.usa 主页（左）与 646 万播放原视频（右）实锤：1.6 万粉硬发 475 贴，单条 24.6 万赞 / 3,377 评论（左图可点击放大，右侧可直接点播）</figcaption>
       </figure>
 
       <p>更离谱的是我随手扒了下它官网图片源文件，直接笑出声——<strong>全站 8 张商品棚拍图和办公室/晚宴生活图，源码文件名清一色叫 <code>hf_20261130_164050</code> 到 <code>hf_20261130_164609.png</code>！</strong> 懂行的秒懂：<code>hf_</code> 是 Higgsfield AI 的默认导出前缀。也就是说，卖家 11 月 30 日下午<strong>只花了 6 分钟就用 AI 生成完整个独立站图库，连文件名都懒得改</strong>，当天发 IG 批量赛马直接起爆，随后两天内全网冒出一批跟风独立站（比如圣诞老人版 <code>santaflip.store</code> 卖 €27.95 卖空转预售，跟风号 1,260 粉洗 76 条变体视频也干出 271 万播放）。</p>
