@@ -608,8 +608,8 @@
       background: var(--surface);
     }
 
-    /* Split Showcase Card (Left Profile + Right Playable Video, Always Side-by-Side) */
-    .split-showcase {
+    /* Combined Single-Video Showcase Card (Figure 2: Left Profile + Right Video in 1 MP4) */
+    .combo-video-card {
       margin: 26px auto 32px;
       max-width: 700px;
       border-radius: var(--radius-lg);
@@ -620,47 +620,20 @@
       overflow: hidden;
     }
 
-    .split-grid {
-      display: grid;
-      grid-template-columns: 502fr 563fr;
-      gap: 0;
-      width: 100%;
-      align-items: stretch;
+    .combo-video-stage {
       background: #000000;
     }
 
-    .split-pane {
-      position: relative;
-      overflow: hidden;
-      background: #000000;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .split-pane-img {
-      cursor: zoom-in;
-      background: #FFFFFF;
-      border-right: 2px solid #0B0D12;
-    }
-
-    .split-pane-img img {
+    .combo-video-stage video {
       display: block;
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .split-pane-video video {
-      display: block;
-      width: 100%;
-      height: 100%;
-      aspect-ratio: 9 / 16;
-      object-fit: cover;
+      height: auto;
+      max-height: 680px;
       background: #000000;
       outline: none;
     }
 
-    .split-showcase figcaption {
+    .combo-video-card figcaption {
       padding: 13px 18px;
       font-size: 13.5px;
       line-height: 1.6;
@@ -1243,11 +1216,11 @@
         display: none;
       }
 
-      .split-showcase .video-card-head {
+      .combo-video-card .video-card-head {
         padding: 11px 14px;
       }
 
-      .split-showcase figcaption {
+      .combo-video-card figcaption {
         padding: 11px 14px;
         font-size: 12.5px;
       }
@@ -1330,29 +1303,24 @@
     <section class="section" id="intro">
       <p>这两天在 IG 上挖到一个离谱的圣诞带货爆款号：<code>@flipmas.usa</code>，卖一个「放上咖啡杯就会弹起搞怪小手」的毛线恶搞杯垫。<strong>才 1.6 万粉丝，一口气发了 475 篇帖子，置顶 3 条直接跑出 646 万播放（单条 24.6 万赞 / 3,377 评论）、139 万播放和 62.9 万播放</strong>；点进主页挂的独立站 <code>flipmas.shop</code> 一看，单个居然敢卖 <strong>$39.99（约 ¥280）</strong>，4 个装卖 <strong>$84.99</strong>！</p>
 
-      <figure class="split-showcase" id="fig-02-split">
+      <figure class="combo-video-card" id="fig-02-split">
         <div class="video-card-head">
           <div class="video-title-group">
-            <span class="video-pill video-pill-v2">左主页 · 右原视频</span>
-            <span class="video-title">@flipmas.usa 646 万播放实锤</span>
+            <span class="video-pill video-pill-v2">🎬 一体视频 · 左主页右原片</span>
+            <span class="video-title">@flipmas.usa 646 万播放实锤（14s）</span>
           </div>
           <div class="video-meta-right">
-            <span>24.6 万赞 · 3,377 评论</span>
-            <a class="video-download" href="https://www.instagram.com/reel/DgYAE27O0D8/" target="_blank" rel="noopener noreferrer">原 IG 链接 ↗</a>
+            <a class="video-download" href="assets/videos/vid_00_flipmas_combo.mp4" download="flipmas_左主页右646万原片.mp4">下载合并 MP4</a>
+            <a class="video-download" href="https://www.instagram.com/reel/DgYAE27O0D8/" target="_blank" rel="noopener noreferrer">原 IG ↗</a>
           </div>
         </div>
-        <div class="split-grid">
-          <div class="split-pane split-pane-img lightbox-trigger" data-src="assets/images/02_flipmas_profile_left.png" data-caption="图 2（左）｜@flipmas.usa IG 主页：1.6 万粉硬发 475 贴，置顶 646 万 / 139 万 / 62.9 万播放">
-            <img src="assets/images/02_flipmas_profile_left.png" alt="@flipmas.usa 主页截图" loading="lazy" />
-          </div>
-          <div class="split-pane split-pane-video">
-            <video controls playsinline preload="metadata" poster="assets/videos/poster_00.jpg">
-              <source src="assets/videos/vid_00_flipmas_original.mp4" type="video/mp4" />
-              您的浏览器暂不支持内嵌视频播放。
-            </video>
-          </div>
+        <div class="combo-video-stage">
+          <video controls playsinline preload="metadata" poster="assets/videos/poster_00_combo.jpg">
+            <source src="assets/videos/vid_00_flipmas_combo.mp4" type="video/mp4" />
+            您的浏览器暂不支持内嵌视频播放，请点击右上角下载观看。
+          </video>
         </div>
-        <figcaption>图 2｜@flipmas.usa 主页（左）与 646 万播放原视频（右）实锤：1.6 万粉硬发 475 贴，单条 24.6 万赞 / 3,377 评论（左图可点击放大，右侧可直接点播）</figcaption>
+        <figcaption>图 2｜@flipmas.usa 主页（左）与 646 万播放原视频（右）合体实锤视频：1.6 万粉硬发 475 贴，单条 24.6 万赞 / 3,377 评论</figcaption>
       </figure>
 
       <p>更离谱的是我随手扒了下它官网图片源文件，直接笑出声——<strong>全站 8 张商品棚拍图和办公室/晚宴生活图，源码文件名清一色叫 <code>hf_20261130_164050</code> 到 <code>hf_20261130_164609.png</code>！</strong> 懂行的秒懂：<code>hf_</code> 是 Higgsfield AI 的默认导出前缀。也就是说，卖家 11 月 30 日下午<strong>只花了 6 分钟就用 AI 生成完整个独立站图库，连文件名都懒得改</strong>，当天发 IG 批量赛马直接起爆，随后两天内全网冒出一批跟风独立站（比如圣诞老人版 <code>santaflip.store</code> 卖 €27.95 卖空转预售，跟风号 1,260 粉洗 76 条变体视频也干出 271 万播放）。</p>
