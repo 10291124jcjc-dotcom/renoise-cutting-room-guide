@@ -950,6 +950,36 @@
       line-height: 1.75;
     }
 
+    /* Mid-Article Exclusive CTA Strip */
+    .inline-cta {
+      margin: -14px 0 32px;
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      background: var(--surface-tint);
+      border: 1px solid rgba(234, 88, 12, 0.28);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .inline-cta-text {
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .inline-cta-text small {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
     /* Official CTA Banner */
     .cta-banner {
       margin: 34px 0 40px;
@@ -1267,7 +1297,7 @@
 
       <div class="hero-actions">
         <a class="btn btn-primary" href="#video-v2">▶ 直接看 9 轨成片对比</a>
-        <a class="btn btn-ghost" href="https://renoise.ai/" target="_blank" rel="noopener noreferrer">直达 Renoise 官网 ↗</a>
+        <a class="btn btn-ghost" href="https://renoise.onelink.me/Gxyb?pid=xcom&amp;c=ddjcxx-livia-202612&amp;af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dddjcxx-livia-202612" target="_blank" rel="noopener noreferrer">专属入口体验 Renoise ↗</a>
         <a class="btn btn-ghost" href="#pinned-copy">📋 跳到评论区置顶文案</a>
       </div>
 
@@ -1333,7 +1363,7 @@
         <figcaption>图 3｜独立站 flipmas.shop 图源检测实锤：Shopify CDN 全站商品图保留 hf_20261130_164050～164609 默认前缀，6 分钟 AI 批量生图</figcaption>
       </figure>
 
-      <p>问题来了：以前这种欧美实景 UGC 带货片，就算用单点 AI 生成了画面，剪辑还得导出倒腾进剪映手动粗剪、找配乐、对齐弹起音效、逐条洗几十上百个不同开头版本赛马。今天我亲自拿它的 2 张官网商品图，丢进多端云剪辑 AI 视频 Agent——<strong><a class="text-link" href="https://renoise.ai/" target="_blank" rel="noopener noreferrer">Renoise Cutting Room</a></strong>，<strong>全程没打开剪映、没买样品、没请老外演员</strong>，只用中文对话就把<strong>「2 张产品图生 3 段 1080P 欧美实景 → 自动建 9 轨时间线加字幕、真彩色 Emoji 贴图、Boing 音效和圣诞 BGM → 一句话改稿修样式 → 手机 App 打开同一云端项目换开头 Hook 导出版本 3」</strong>整套流程 10 分钟跑通了。</p>
+      <p>问题来了：以前这种欧美实景 UGC 带货片，就算用单点 AI 生成了画面，剪辑还得导出倒腾进剪映手动粗剪、找配乐、对齐弹起音效、逐条洗几十上百个不同开头版本赛马。今天我亲自拿它的 2 张官网商品图，丢进多端云剪辑 AI 视频 Agent——<strong>Renoise Cutting Room</strong>，<strong>全程没打开剪映、没买样品、没请老外演员</strong>，只用中文对话就把<strong>「2 张产品图生 3 段 1080P 欧美实景 → 自动建 9 轨时间线加字幕、真彩色 Emoji 贴图、Boing 音效和圣诞 BGM → 一句话改稿修样式 → 手机 App 打开同一云端项目换开头 Hook 导出版本 3」</strong>整套流程 10 分钟跑通了。</p>
     </section>
 
     <hr class="divider" />
@@ -1374,7 +1404,7 @@
         <li><strong>2. 剪辑与赛马墙</strong>：以前在<strong>剪映</strong>（或 Premiere、Final Cut、达芬奇）里，光是手动粗剪停顿、配圣诞 BGM、精准对齐 3 次弹起音效、排字幕贴图，一条就要折腾一两小时；如果要像 <code>@flipmas.usa</code> 那样批量洗几十上百个不同人群和开头 Hook 赛马，还没跑出爆款人就已经剪吐了。</li>
       </ul>
 
-      <p>这也是为什么这次我直接用 <a class="text-link" href="https://renoise.ai/" target="_blank" rel="noopener noreferrer">Renoise Cutting Room</a> 来复刻——它不是单纯的 AI 视频生成器，而是<strong>第一个多端云剪辑的 AI 视频 Agent</strong>：从剧本分镜、缺镜头当场生成、到剪辑包装和跨端导出，全在一个对话框里开口说完就干完，<strong>全程不用打开剪映</strong>。</p>
+      <p>这也是为什么这次我直接用 <strong>Renoise Cutting Room</strong> 来复刻——它不是单纯的 AI 视频生成器，而是<strong>第一个多端云剪辑的 AI 视频 Agent</strong>：从剧本分镜、缺镜头当场生成、到剪辑包装和跨端导出，全在一个对话框里开口说完就干完，<strong>全程不用打开剪映</strong>。</p>
 
       <figure class="media-fig">
         <div class="fig-img-wrap lightbox-trigger" data-src="assets/images/05_workflow_comparison.png" data-caption="图 5｜传统跨境带货视频流 vs Renoise Cutting Room 一站式 AI 赛马流">
@@ -1398,7 +1428,7 @@
 
       <!-- Step 1 -->
       <h3 id="step-1"><span class="step-pill">步骤 1</span>打开 Renoise 首页，直接点进 Cutting Room</h3>
-      <p>打开 <a class="text-link" href="https://renoise.ai/" target="_blank" rel="noopener noreferrer">renoise.ai</a>（网页版、电脑桌面版和手机 App 用同一个账号与云端积分），在首页功能栏直接点击 <strong>Cutting Room</strong>（卡片下方写得很直白：<code>Share an idea, the Agent makes the full video</code>——说一个想法，Agent 帮你做出整条成片）。首页顶部也能直接看到 12 月年付首年 2.1 折特惠，以及 12 月 15 日刚上线的 45 秒直出新模型 <strong>Kling 4.5 Preview</strong>。</p>
+      <p>打开 <strong>Renoise</strong> 官网（网页版、电脑桌面版和手机 App 用同一个账号与云端积分），在首页功能栏直接点击 <strong>Cutting Room</strong>（卡片下方写得很直白：<code>Share an idea, the Agent makes the full video</code>——说一个想法，Agent 帮你做出整条成片）。首页顶部也能直接看到 12 月年付首年 2.1 折特惠，以及 12 月 15 日刚上线的 45 秒直出新模型 <strong>Kling 4.5 Preview</strong>。</p>
 
       <figure class="media-fig">
         <div class="fig-img-wrap lightbox-trigger" data-src="assets/images/06_step01_home.png" data-caption="图 6｜Renoise 首页原图与 Cutting Room 入口">
@@ -1553,9 +1583,18 @@
         <div class="video-card-foot">1080×1920 竖屏成片 V2 · 直接对比步骤 4 原始裸片感受免开剪映的包装反差。</div>
       </div>
 
+      <!-- Exclusive Tracking Link #1: Right below First Edited Video V2 -->
+      <div class="inline-cta">
+        <div class="inline-cta-text">
+          👉 想亲自体验同款 Cutting Room 一键 9 轨剪辑？
+          <small>12 月年付 2.1 折 + Cutting Room 剪辑限时免费，网页版 / 手机 App 自适应直达</small>
+        </div>
+        <a class="btn btn-primary" href="https://renoise.onelink.me/Gxyb?pid=xcom&amp;c=ddjcxx-livia-202612&amp;af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dddjcxx-livia-202612" target="_blank" rel="noopener noreferrer">专属入口直达体验 ↗</a>
+      </div>
+
       <!-- Step 6 -->
       <h3 id="step-6"><span class="step-pill">步骤 6</span>跨端实测 —— 电脑开剪，出门手机 Renoise App 一句话洗出版本 3 直接导出</h3>
-      <p>前面说过，<code>@flipmas.usa</code> 能跑出 646 万播放，靠的就是「同一套素材批量洗不同人群和开头 Hook 赛马」。以往出门在外根本没法改工程，而 Renoise 的项目全在云端同步——我离开电脑后，打开手机上的 <a class="text-link" href="https://renoise.onelink.me/Gxyb" target="_blank" rel="noopener noreferrer">Renoise App</a>，首页「最近项目」里直接同步出了电脑刚剪完的那条 3 镜头工程。</p>
+      <p>前面说过，<code>@flipmas.usa</code> 能跑出 646 万播放，靠的就是「同一套素材批量洗不同人群和开头 Hook 赛马」。以往出门在外根本没法改工程，而 Renoise 的项目全在云端同步——我离开电脑后，打开手机上的 <strong>Renoise App</strong>，首页「最近项目」里直接同步出了电脑刚剪完的那条 3 镜头工程。</p>
 
       <p>我直接在手机对话框发了一句：<strong>「画面和节奏保持不变，把前两段顶部开头字幕换成两行居中的 Do NOT let your COWORKER / see this.. 😂🎄，背景音乐音量调低 10%，直接导出」</strong>。不到一分钟，手机上直接交付了 <strong>Version 3 高清成片</strong>（彩色 Emoji、3 处 Boing 音效和结尾 CTA 纹丝不动），直接点导出就能发 IG Reels 或 TikTok！</p>
 
@@ -1684,13 +1723,12 @@
         </div>
       </div>
 
-      <!-- Official CTA Banner -->
+      <!-- Official CTA Banner (Exclusive Tracking Link #2: End of Chapter 05 December Promo) -->
       <div class="cta-banner">
-        <h3>Renoise 官方直达入口（12 月 2.1 折 + Cutting Room 限时免费）</h3>
-        <p>网页版、电脑桌面版与手机 App 共用同一账号、云端项目与积分体系，不限量窗口截至北京时间 12 月 22 日中午 12:00。</p>
+        <h3>Renoise 官方专属直达入口（12 月 2.1 折 + Cutting Room 限时免费）</h3>
+        <p>网页版、电脑桌面版与手机 App 共用同一账号、云端项目与积分体系，点击下方专属链接自动适配电脑网页端与手机 App 下载（不限量窗口截至北京时间 12 月 22 日中午 12:00）。</p>
         <div class="cta-buttons">
-          <a class="btn btn-primary" href="https://renoise.ai/" target="_blank" rel="noopener noreferrer">🌐 网页版 / 电脑版直达：renoise.ai ↗</a>
-          <a class="btn btn-ghost" href="https://renoise.onelink.me/Gxyb" target="_blank" rel="noopener noreferrer">📱 手机版 App 下载（iOS / 安卓）↗</a>
+          <a class="btn btn-primary" href="https://renoise.onelink.me/Gxyb?pid=xcom&amp;c=ddjcxx-livia-202612&amp;af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dddjcxx-livia-202612" target="_blank" rel="noopener noreferrer">🚀 专属链接直达（网页版 / 手机 App 自适应）↗</a>
         </div>
       </div>
 
@@ -1716,8 +1754,8 @@
 ✂️ Advanced 年付专享 Cutting Room 剪辑限时免费（批量洗多版本不扣剪辑积分）
 🎬 12 月 22 日前新开年付，Seedance 2.5 / HappyWan（480P &amp; 720P）与 Kling 4.5 Preview（480P）不限量生成不扣积分，成片明确可商用！
 
-直达入口 👉 https://renoise.ai/
-手机 App 下载 👉 https://renoise.onelink.me/Gxyb
+直达入口 👉 https://renoise.onelink.me/Gxyb?pid=xcom&amp;c=ddjcxx-livia-202612&amp;af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dddjcxx-livia-202612
+手机 App 下载 👉 https://renoise.onelink.me/Gxyb?pid=xcom&amp;c=ddjcxx-livia-202612&amp;af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dddjcxx-livia-202612
 
 实操遇到任何卡点或想看春节/情人节测品提示词，直接评在下面 👇</pre>
       </div>
